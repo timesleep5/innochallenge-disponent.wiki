@@ -12,7 +12,7 @@ The following icons will represent one actor:
 🔊 "I'm sorry to hear that. Thank you for the information. I noted that driver "D05" will not take his next shift."<br/>
 -- <br/>
 🖥️ New changes have been reported. Do you want to refresh?<br/>
-🧔‍♂️ <Click refresh><br/>
+🧔‍♂️ \<Click refresh\><br/>
 🖥️ Examples of the changed routes visualized within Open street map.<br/>
 [END]<br/>
 
