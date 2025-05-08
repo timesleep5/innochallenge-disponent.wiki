@@ -1,6 +1,5 @@
-# Frontend
 
-### Structure
+### Structure in angular
 
 core
 - footer
