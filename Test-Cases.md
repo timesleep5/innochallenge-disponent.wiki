@@ -17,7 +17,7 @@ The following icons will represent one actor:
 [END]<br/>
 
 ### Case 2 - Invalid Example
-🚚 Does not feel well -> "Hey I am driver "P456" and I am not feeling well. I can't take my shift" <br/>
+🚚 Does not feel well -> "Hey I am driver "P456" and I am not feeling well. I can't take my shift" <br/> (D has been miss-classified ad P)
 🔊 "I'm sorry to hear that. Thank you for the information. Unluckily the id "P456" is not mapped to any driver. Can you provide your correct id please? / Please try again" [Depends on Mathias]<br/>
 --<br/>
 [END]<br/>
