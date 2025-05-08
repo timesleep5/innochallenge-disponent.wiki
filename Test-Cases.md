@@ -24,12 +24,13 @@ The following icons will represent one actor:
 
 ### Case 3 - Missing Details Example
 🚚 Does not feel well -> "Hey, I dont feel well" / "Hey, I am Jens Müller. I am not feeling good."<br/>
-🔊 Hey, I am sorry to hear that. I need further details to handle your request. Could you provide your id? / Please try again? [Depends on Mathias]<br/>
+🔊 "Hey, I am sorry to hear that. I need further details to handle your request. Could you provide your id? / Please try again?" [Depends on Mathias]<br/>
 --<br/>
 [END]<br/>
 
 ## Trucks and Trailers
 The same test cases could be defined for trucks and trailers. Whether we implement them depends on the remaining time.
+Reasons why these parts might fail are because of technical failures etc.
 
 
 Requirement for Open Street Map / ...:
