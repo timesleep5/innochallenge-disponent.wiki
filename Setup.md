@@ -1,6 +1,6 @@
 ## Dependencies
 Install leaflet:
 ```bash
- npm install leaflet @asymmetrik/ngx-leaflet --force
+npm install leaflet
+npm install --save-dev @types/leaflet
 ```
---force because of version mismatch. Use only in production.
